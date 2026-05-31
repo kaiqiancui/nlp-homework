@@ -1,0 +1,14 @@
+{
+  "batch_size": 4,
+  "created_at_unix": 1780215597.658,
+  "elapsed_seconds": 140.373,
+  "embedded_chunk_count": 314,
+  "embedding_dim": 1024,
+  "keep_alive": "0",
+  "limit": null,
+  "model": "qwen3-embedding:0.6b",
+  "ollama_url": "http://localhost:11434",
+  "output_path": "data/processed/embeddings.jsonl",
+  "source_chunk_count": 314,
+  "source_chunks_path": "data/processed/chunks.jsonl"
+}

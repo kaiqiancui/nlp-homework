@@ -1,0 +1,16 @@
+{
+  "chunk_count": 314,
+  "document_count": 14,
+  "generated_at": "2026-05-31T09:46:45.344773+00:00",
+  "input_dir": "data/sources",
+  "output_path": "data/processed/chunks.jsonl",
+  "parameters": {
+    "chunk_size": 1000,
+    "overlap": 120,
+    "supported_suffixes": [
+      ".json",
+      ".md",
+      ".txt"
+    ]
+  }
+}
